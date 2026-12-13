@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "id": "example.quant.rsi_trend_pullback",
+  "name": "RSI Trend Pullback (External Sample)",
+  "version": "1.0.0",
+  "minSdkVersion": "0.3.0",
+  "author": "PTView SDK Samples",
+  "description": "Standalone external C# Strategy Plugin demonstrating PTView.SDK v3 (ParameterSchema, MTF zero-lookahead, Indicators, ATR Brackets, Chart Drawings, State & Notify).",
+  "entryPointDll": "SampleRsiTrendStrategy.dll"
+}
